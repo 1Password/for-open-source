@@ -11,6 +11,9 @@ on:
   # allow for manual deploys
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   aggregate:
     runs-on: ubuntu-latest
